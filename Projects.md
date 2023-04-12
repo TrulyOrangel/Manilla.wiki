@@ -18,4 +18,4 @@ I also want to implement scoring systems for each model including
 * Portmanteau Tests (this is like 7 scores in one)
 * There's more but I'm forgetting
 
-This is gonna be a long-term project, especially if I want to make it somewhat useable. Some other goals are to have a terminal system that makes this bearable to run. Who knows, this may expand into a multi-file project. Pipe dream: building a front-end for this thing.
+This is gonna be a long-term project, especially if I want to make it somewhat useable. Some other goals are to have a terminal system that makes this bearable to run. Who knows, this may expand into a multi-file project. Pipe dream: building a front-end for this thing. Realistic pipe dream: A basic txt/csv file reader that then forecasts data from there.
